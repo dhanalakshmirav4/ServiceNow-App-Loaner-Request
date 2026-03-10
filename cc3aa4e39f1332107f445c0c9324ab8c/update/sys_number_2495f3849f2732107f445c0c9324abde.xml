@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
+    <sys_number action="INSERT_OR_UPDATE">
+        <category display_value="" name="x_cdltd_loaner_r_0_loaner_task">x_cdltd_loaner_r_0_loaner_task</category>
+        <maximum_digits>7</maximum_digits>
+        <number>1000</number>
+        <prefix>LOA</prefix>
+        <sys_class_name>sys_number</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-06 10:33:49</sys_created_on>
+        <sys_id>2495f3849f2732107f445c0c9324abde</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>LOA</sys_name>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">cc3aa4e39f1332107f445c0c9324ab8c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">cc3aa4e39f1332107f445c0c9324ab8c</sys_scope>
+        <sys_update_name>sys_number_2495f3849f2732107f445c0c9324abde</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-06 10:33:49</sys_updated_on>
+    </sys_number>
+</record_update>
